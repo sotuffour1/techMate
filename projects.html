@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="TechMate_logo-removebg-preview.png">
+    <title>Document</title>
+</head>
+<body class="">
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="TechMate_logo-removebg-preview.png" alt="TechMate logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Explore Projects</a></li>
+                <li><a href="#">How It Works</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html" class="btn-primary">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="body">
+    <section class="project-header">
+        <h1>Projects</h1>
+        <p>Create a project or join an existing one</p>
+    </section>
+
+    <section class="create-project">
+        <h2>Create a New Project</h2>
+
+        <form action="">
+            <label for="project-title">Project Title</label>
+            <input 
+            type="text"
+            id="project-title"
+            placeholder="e.g. Tracker App"
+            required
+            />
+
+            <label for="project-description">Project Description</label>
+            <textarea name="" 
+            id="project-description"
+            rows="5"
+            placeholder="Briefly describe you project idea..."
+            required
+            ></textarea>
+
+            <label for="target-mate">Target Mate (Skills and Roles)</label>
+            <input type="text"
+            id="target-mate"
+            placeholder="React &bull; Database"
+            required
+            />
+
+            <button type="submit">Post Project</button>
+        </form>
+    </section>
+
+    <section class="project-list">
+        <h2>Available Projects</h2>
+
+        <div class="project-card">
+         <h3>Expense Tracker</h3>
+         <p>Looking to build personal finance tracker.</p>
+         <p><strong>Target Mate:</strong> Backend &bull; Node.js</p>
+         <button>View Details</button>   
+        </div>
+
+        <div class="project-card">
+            <h3>Study Planner</h3>
+            <p>A web app that help students oraganize their study time</p>
+            <p><strong>Target Mate:</strong> UI/UX Designer</p>
+         <button>View Details</button>
+        </div>
+    </section>
+    </main>
+
+     <footer>
+        <p>&copy; 2026 TechMate. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
