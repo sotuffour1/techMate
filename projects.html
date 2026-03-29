@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
      <link rel="stylesheet" href="style.css">
     <link rel="icon" href="TechMate_logo-removebg-preview.png">
-    <title>Document</title>
+    <title>Project | TechMate</title>
 </head>
 <body class="">
     <header>
@@ -15,10 +15,9 @@
             </div>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html">Explore Projects</a></li>
-                <li><a href="#">How It Works</a></li>
-                <li><a href="login.html">Login</a></li>
-                <li><a href="register.html" class="btn-primary">Sign Up</a></li>
+                <li><a href="about.html">About</a></li>              
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="projects.html" class="btn-primary">Post Project</a></li>
             </ul>
         </nav>
     </header>
@@ -32,56 +31,166 @@
     <section class="create-project">
         <h2>Create a New Project</h2>
 
-        <form action="">
+        <form id="projectForm">
             <label for="project-title">Project Title</label>
-            <input 
-            type="text"
-            id="project-title"
-            placeholder="e.g. Tracker App"
-            required
-            />
+            <input type="text" id="project-title" placeholder="e.g. Tracker App"required/>
 
             <label for="project-description">Project Description</label>
-            <textarea name="" 
-            id="project-description"
-            rows="5"
-            placeholder="Briefly describe you project idea..."
-            required
-            ></textarea>
+            <textarea name="" id="project-description" rows="5" placeholder="Briefly describe you project idea..." required>
+            </textarea>
 
             <label for="target-mate">Target Mate (Skills and Roles)</label>
-            <input type="text"
-            id="target-mate"
-            placeholder="React &bull; Database"
-            required
-            />
+            <input type="text" id="target-mate" placeholder="React &bull; Database" required/>
 
             <button type="submit">Post Project</button>
+
         </form>
     </section>
 
     <section class="project-list">
         <h2>Available Projects</h2>
+           <div class="project-box">
+           <div class="project-owner">
+           <img src="images/1.png" class="owner-photo">
+           <div>
+            <h4 class="owner-name">John Doe</h4>
+            <p class="owner-field">Backend Developer</p>
+           </div>
+           </div>
+          <h3 class="project-title">Expense Tracker</h3>
 
-        <div class="project-card">
-         <h3>Expense Tracker</h3>
-         <p>Looking to build personal finance tracker.</p>
-         <p><strong>Target Mate:</strong> Backend &bull; Node.js</p>
-         <button>View Details</button>   
+          <p class="project-description">
+          Looking to build a personal finance tracker that helps users monitor spending.
+          </p>
+
+         <p class="target-mate">
+         <strong>Target Mate:</strong> Node.js • Database
+         </p>
+
+           <p class="project-status available">● Project Available</p>
+
+            <div class="project-actions">
+             <button class="join-btn">Request to Join</button>
+              <button class="message-btn">Message Owner</button>
+            </div>
+         </div>
+
+        <div class="project-box">
+        <div class="project-owner">
+            <img src="images/3.png" class="owner-photo">
+            <div>
+                <h4 class="owner-name">Jane Smith</h4>
+                <p class="owner-field">Frontend Developer</p>
+                
+            </div>
+            </div>
+            <h3 class="project-title">Recipe App</h3>
+    
+            <p class="project-description">
+            Building a recipe app that allows users to discover and share their favorite recipes.
+            </p>
+    
+            <p class="target-mate">
+            <strong>Target Mate:</strong> React • CSS
+            </p>
+    
+            <p class="project-status available">● Project Available</p>
+    
+            <div class="project-actions">
+                <button class="join-btn">Request to Join</button>
+                <button class="message-btn">Message Owner</button>
+            </div>
         </div>
 
-        <div class="project-card">
-            <h3>Study Planner</h3>
-            <p>A web app that help students oraganize their study time</p>
-            <p><strong>Target Mate:</strong> UI/UX Designer</p>
-         <button>View Details</button>
+        <div class="project-box">
+        <div class="project-owner">
+            <img src="images/7.png" class="owner-photo">
+            <div>
+                <h4 class="owner-name">Alice Johnson</h4>
+                <p class="owner-field">Full Stack Developer</p>
+                
+            </div>
+            </div>
+            <h3 class="project-title">E-commerce Platform</h3>
+
+            <p class="project-description">
+            Developing a comprehensive e-commerce platform with a modern UI and seamless checkout experience.
+            </p>
+
+            <p class="target-mate">
+            <strong>Target Mate:</strong> React • Node.js • Database
+            </p>
+
+            <p class="project-status available">● Project Available</p>
+
+            <div class="project-actions">
+                <button class="join-btn">Request to Join</button>
+                <button class="message-btn">Message Owner</button>
+            </div>
         </div>
-    </section>
+
+        <div class="project-box">
+        <div class="project-owner">
+            <img src="images/6.png" class="owner-photo">
+            <div>
+                <h4 class="owner-name">Mike Richards</h4>
+                <p class="owner-field">Full Stack Developer</p>
+                
+            </div>
+            </div>
+            <h3 class="project-title">Database Design</h3>
+
+            <p class="project-description">
+            Developing a comprehensive e-commerce platform with a modern UI and seamless checkout experience.
+            </p>
+
+            <p class="target-mate">
+            <strong>Target Mate:</strong> React • Node.js • Database
+            </p>
+
+            <p class="project-status available">● Project Available</p>
+
+            <div class="project-actions">
+                <button class="join-btn">Request to Join</button>
+                <button class="message-btn">Message Owner</button>
+            </div>
+        </div>
+
+         <div class="project-box">
+            <div class="project-owner">
+            <img src="images/4.png" class="owner-photo">
+            <div>
+                <h4 class="owner-name">Bernard Johnson </h4>
+                <p class="owner-field">Full Stack Developer</p>
+                
+            </div>
+            </div>
+            <h3 class="project-title">E-commerce Platform</h3>
+
+            <p class="project-description">
+            Developing a comprehensive e-commerce platform with a modern UI and seamless checkout experience.
+            </p>
+
+            <p class="target-mate">
+            <strong>Target Mate:</strong> React • Node.js • Database
+            </p>
+
+            <p class="project-status available">● Project Available</p>
+
+            <div class="project-actions">
+                <button class="join-btn">Request to Join</button>
+                <button class="message-btn">Message Owner</button>
+            </div>
+          </div>
+
+
+       
+     </section>
     </main>
 
      <footer>
         <p>&copy; 2026 TechMate. All rights reserved.</p>
     </footer>
-
+<script src="TechMate.js"></script>
 </body>
 </html>

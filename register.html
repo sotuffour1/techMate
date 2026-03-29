@@ -15,8 +15,8 @@
             </div>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="register.html">Explore Projects</a></li>
-                <li><a href="#">How It Works</a></li>
+                <li><a href="projects.html">Explore Projects</a></li>
+                <li><a href="about.html">How It Works</a></li>
                 <li><a href="login.html">Login</a></li>
                 <li><a href="register.html" class="btn-primary">Sign Up</a></li>
             </ul>
@@ -25,27 +25,41 @@
 
      <div class="form">
         <div class="wrapper">
-            <form action="">
-        <h1>Register</h1>
-        <div class="inputbox">
-            <input type="text" placeholder="Full Name" required>
-            <input type="email" placeholder="Email" required>
-            <input type="password" placeholder="Password" required> 
-            <input type="password" name="confirm password" placeholder="Confitm Password">
-        </div>
-        <div class="sub-btn">
-                <button type="submit" class="btn">Register</button>
+            <form id="registerForm">
+              
+             <h1>Register</h1>
+             <div class="inputbox">
+               <input type="text" id="fullname" placeholder="Full Name">
+               <small class="error" id="nameError"></small>
              </div>
-             <div class="register-link">
-                <div class="register-link">
-                    <p>Already have an account? <a href="login.html">Login</a></p>
-                </div>
+
+             <div class="inputbox">
+              <input type="email" id="email" placeholder="Email">
+              <small class="error" id="emailError"></small>
              </div>
+
+             <div class="inputbox">
+              <input type="password" id="password" placeholder="Password">
+               <small class="error" id="passwordError"></small>
+             </div>
+
+             <div class="inputbox">
+               <input type="password" id="confirmPassword" placeholder="Confirm Password">
+               <small class="error" id="confirmPasswordError"></small>
+             </div>
+
+             <div class="sub-btn">
+               <button type="submit" class="btn">Register</button>
+             </div>
+
+              <p>Already have an account? <a href="login.html">Login</a></p>
+
             </form>
-    </div>
+        </div>
     </div>
     <footer>
         <p>&copy; 2026 TechMate. All rights reserved.</p>
     </footer>
+    <script src="TechMate.js"></script>
 </body>
 </html>

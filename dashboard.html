@@ -1,45 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Dashboard | TechMate</title>
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+     <title>Dashboard | TechMate</title>
 
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="TechMate_logo-removebg-preview.png">
+     <link rel="stylesheet" href="style.css">
+     <link rel="icon" href="TechMate_logo-removebg-preview.png">
 </head>
 
-<body>
+ <body>
 
-<header>
-    <nav class="navbar">
+        <header>
+        <nav class="navbar">
         <div class="logo">
             <img src="TechMate_logo-removebg-preview.png" alt="TechMate logo">
         </div>
         <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html">Home</a></li>            
+            <li><a href="about.html">About</a></li>            
             <li><a href="projects.html">Explore Projects</a></li>
-            <li><a href="#">How It Works</a></li>
             <li><a href="login.html">Login</a></li>
-            <li><a href="register.html" class="btn-primary">Sign Up</a></li>
+            <li><a href="projects.html" class="btn-primary">Post Project</a></li>
         </ul>
     </nav>
 </header>
 
 <aside class="sidebar">
-    <h3>TechMate</h3>
+    <h3>Dashboard</h3>
     <ul>
-        <li>Dashboard</li>
-        <li>Profile</li>
+        <li id="openProfile">Profile</li>
         <li>Projects</li>
-        <li>Messages</li>
-        <li>Logout</li>
+        <li id="openMessages">Messages</li>
+        <li id="logoutBtn">Logout</li>
     </ul>
 </aside>
 
-<main>
-    <h1>WELCOME BACK</h1>
+<main class="main_section">
+    <h1 id="welcomeText">WELCOME BACK</h1>
+
+    <section class="profile-display">
+    <div class="profile-card">
+        <img src="https://via.placeholder.com/120" id="displayPhoto">
+        <h3 id="displayName">Your Name</h3>
+        <p id="displayField">Tech Field</p>
+        <p id="displayBio">Your bio will appear here.</p>
+    </div>
+</section>
 
     <section class="stats">
         <div>Active Projects: 2</div>
@@ -47,7 +55,7 @@
         <div>Messages: 4</div>
     </section>
 
-    <button ><a href="project.html">Create Project</a></button>
+    <button><a href="projects.html" class="btn-dashboard">Create Project</a></button>
 
     <section class="activity">
         <h2>Recent Activity</h2>
@@ -59,5 +67,83 @@
     <p>&copy; 2026 TechMate. All rights reserved.</p>
 </footer>
 
-</body>
+
+
+          <div class="profile-modal" id="profileModal">
+             <div class="profile-content">
+
+             <span class="close-modal" id="closeProfile">&times;</span>
+                <h2>Edit Profile</h2>
+
+                <form class="profile-form" id="profileForm">
+
+                <div class="image-preview-container">
+            <img src="https://via.placeholder.com/120" 
+             id="previewImage" 
+             class="preview-image">
+               </div>
+
+                <div class="form-group">
+                <label>Profile Photo</label>
+                <input type="file" id="profilePhoto" accept="image/*">
+                </div>
+
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="fullName" required>
+              </div>
+
+             <div class="form-group">
+                <label>Tech Field</label>
+                <input type="text" id="techField" required>
+             </div>
+
+             <div class="form-group">
+                <label>Short Bio</label>
+                <textarea id="bio" rows="3"></textarea>
+             </div>
+
+             <button type="submit" class="btn-dashboard">Save Profile</button>
+
+             </form>
+             </div>
+             </div>
+
+
+             <div class="messages-modal" id="messagesModal">
+          <div class="messages-content">
+
+         <span class="close-modal" id="closeMessages">&times;</span>
+         <h2>Messages</h2>
+
+         <select  id="recepientSelect" style="display: none;"></select>
+          <p class="no-user-msg" id="noUserMsg" style="display: none;">
+            No other User found
+          </p>
+
+
+          <div class="chat-box" id="chatBox"></div>
+
+         <div class="chat-input-area">
+            <input type="text" id="messageInput" placeholder="Type a message...">
+            <button id="sendMessageBtn">Send</button>
+         </div>
+
+         </div>
+         </div>
+
+         <div class="logout-modal" id="logoutModal">
+    <div class="logout-content">
+        <p>Are you sure you want to Log Out?</p>
+
+        <div class="logout-actions">
+            <button id="confirmLogout" class="btn-yes">YES</button>
+            <button id="cancelLogout" class="btn-no">NO</button>
+        </div>
+     </div>
+     </div>
+
+
+      <script src="TechMate.js"></script>
+    </body>
 </html>
