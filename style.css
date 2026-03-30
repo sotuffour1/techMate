@@ -146,49 +146,212 @@ header{
     color: var(--light-text);
 }
 
-/* Projects Section */
-.featured-projects{
-    padding: 50px 20px;
-    background-color: var(--accent-color);
-    margin: auto;
+/* ===== Projects Page ===== */
+.project-header {
     text-align: center;
+    padding: 40px 20px 10px;
 }
-.featured-projects h2{
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 30px;
+
+.project-header h1 {
+    font-size: 36px;
     color: var(--primary-color);
 }
-.project{
-    max-width: 1100px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
+
+.project-header p {
+    color: var(--light-text);
+    margin-top: 8px;
 }
-.project-card{
+
+/* Create Project Form */
+.create-project {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
     background-color: var(--white);
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(96, 96, 239, 0.05);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(96, 96, 239, 0.08);
 }
-.project-card h3{
-    margin-bottom: 10px;
+
+.create-project h2 {
+    margin-bottom: 20px;
+    color: var(--secondary-color);
+    font-size: 22px;
+}
+
+.create-project label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
     color: var(--secondary-color);
 }
-.project-card p{
-    margin-bottom: 10px;
-    color: var(--light-text);
+
+.create-project input,
+.create-project textarea {
+    width: 100%;
+    padding: 10px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border 0.3s;
 }
-.project-card span{
-    display: inline-block;
-    margin-bottom: 15px;
-    color: var(--primary-color);
+
+.create-project input:focus,
+.create-project textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
 }
-.project-card a{
-    text-decoration: none;
-    color: var(--primary-color);
+
+.create-project button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
     font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.create-project button[type="submit"]:hover {
+    opacity: 0.9;
+}
+
+/* Available Projects Grid */
+.proAvai{
+    color: var(--primary-color) ;
+}
+.project-list {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px 60px;
+}
+
+.project-list h2 {
+    font-size: 26px;
+    color: var(--primary-color);
+    margin-bottom: 24px;
+}
+
+#projectsContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+/* Project Card */
+.project-box {
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 4px 12px rgba(96, 96, 239, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.project-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(96, 96, 239, 0.15);
+}
+
+/* Owner Info */
+.project-owner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 4px;
+}
+
+.owner-photo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary-color);
+}
+
+.owner-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin: 0;
+}
+
+.owner-field {
+    font-size: 13px;
+    color: var(--light-text);
+    margin: 0;
+}
+
+.project-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin: 0;
+}
+
+.project-description {
+    font-size: 14px;
+    color: var(--light-text);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.target-mate {
+    font-size: 13px;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+/* Status Badge */
+.project-status {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.project-status.available {
+    color: #22c55e;
+}
+
+/* Action Buttons */
+.project-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.join-btn,
+.message-btn {
+    flex: 1;
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: opacity 0.2s;
+}
+
+.join-btn {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.message-btn {
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.join-btn:hover,
+.message-btn:hover {
+    opacity: 0.8;
 }
 
 /* Footer */

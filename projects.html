@@ -47,8 +47,10 @@
         </form>
     </section>
 
+
+         <h2 class="proAvai">Available Projects</h2>
     <section class="project-list">
-        <h2>Available Projects</h2>
+        <div id="projectsContainer">
            <div class="project-box">
            <div class="project-owner">
            <img src="images/1.png" class="owner-photo">
@@ -182,6 +184,7 @@
                 <button class="message-btn">Message Owner</button>
             </div>
           </div>
+        </div>
 
 
        
@@ -191,6 +194,61 @@
      <footer>
         <p>&copy; 2026 TechMate. All rights reserved.</p>
     </footer>
-<script src="TechMate.js"></script>
+
+<script>
+    const form = document.getElementById("projectForm");
+const projectList = document.getElementById("projectsContainer");
+
+if (form && projectList) {
+
+    form.addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const title = document.getElementById("project-title").value;
+        const description = document.getElementById("project-description").value;
+        const target = document.getElementById("target-mate").value;
+
+        // Pull real user data if available
+        const ownerName = localStorage.getItem("profileName") || "You";
+        const ownerField = localStorage.getItem("profileField") || "Tech Field";
+        const ownerPhoto = localStorage.getItem("profilePhoto") || "https://via.placeholder.com/70";
+
+        const projectBox = document.createElement("div");
+        projectBox.classList.add("project-box");
+
+        projectBox.innerHTML = `
+            <div class="project-owner">
+                <img src="${ownerPhoto}" class="owner-photo">
+                <div>
+                    <h4 class="owner-name">${ownerName}</h4>
+                    <p class="owner-field">${ownerField}</p>
+                </div>
+            </div>
+
+            <h3 class="project-title">${title}</h3>
+
+            <p class="project-description">
+                ${description}
+            </p>
+
+            <p class="target-mate">
+                <strong>Target Mate:</strong> ${target}
+            </p>
+
+            <p class="project-status available">● Project Available</p>
+
+            <div class="project-actions">
+                <button class="join-btn">Request to Join</button>
+                <button class="message-btn">Message Owner</button>
+            </div>
+        `;
+
+        projectList.prepend(projectBox);
+
+        form.reset();
+    });
+
+}
+</script>
 </body>
 </html>
